@@ -1,8 +1,11 @@
-import os
 import numpy as np
 from datetime import datetime, timedelta
 import plotly.graph_objects as go
-from garminconnect import Garmin
+from garmin_personal_api import (
+    GarminPersonalApiClient,
+    PersonalApiAuthenticator,
+    resolve_api_key,
+)
 from dotenv import load_dotenv
 
 load_dotenv(".env.local")
@@ -18,27 +21,33 @@ def get_date_window():
     start_date = end_date - timedelta(days=NUM_WEEKS * 7 - 1)
     return start_date, end_date
 
-GARMIN_TOKEN_DIR = os.path.expanduser("~/.garmin_tokens")
+PAGE_SIZE = 100
 
-def get_garmin_client():
-    client = Garmin(
-        os.getenv("GARMIN_EMAIL"), 
-        os.getenv("GARMIN_PASSWORD"), 
-        prompt_mfa=lambda: input("MFA code: "),
-    )
-    client.login("~/.garminconnect")
-
-    return client
+def get_garmin_token():
+    # Key comes from GARMIN_PERSONAL_API_KEY (.env.local) or
+    # ~/.config/garmin/connect-personal-api-key. The bearer token is cached in
+    # ~/.config/garmin and only re-exchanged when it expires.
+    with PersonalApiAuthenticator() as authenticator:
+        return authenticator.obtain_token(resolve_api_key()).access_token
 
 def get_activities_from_garmin():
-    client = get_garmin_client()
     start_date, end_date = get_date_window()
 
-    activities = client.get_activities_by_date(
-        start_date.strftime("%Y-%m-%d"),
-        end_date.strftime("%Y-%m-%d"),
-        "running",
-    )
+    # The search endpoint is paginated, so keep requesting pages until a
+    # short one comes back.
+    activities = []
+    with GarminPersonalApiClient(get_garmin_token()) as client:
+        while True:
+            page = client.search_activities(
+                start=len(activities),
+                limit=PAGE_SIZE,
+                start_date=start_date.date(),
+                end_date=end_date.date(),
+                activity_type="running",
+            )
+            activities.extend(page)
+            if len(page) < PAGE_SIZE:
+                break
 
     print(f"Total activities fetched: {len(activities)}")
     return activities, start_date, end_date

@@ -1,6 +1,5 @@
 numpy
-pandas
 plotly
 kaleido
-garminconnect
+garmin-connect-personal-api-python
 python-dotenv
