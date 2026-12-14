@@ -6,9 +6,6 @@ from garmin_personal_api import (
     PersonalApiAuthenticator,
     resolve_api_key,
 )
-from dotenv import load_dotenv
-
-load_dotenv(".env.local")
 
 NUM_WEEKS = 52
 
@@ -24,9 +21,10 @@ def get_date_window():
 PAGE_SIZE = 100
 
 def get_garmin_token():
-    # Key comes from GARMIN_PERSONAL_API_KEY (.env.local) or
-    # ~/.config/garmin/connect-personal-api-key. The bearer token is cached in
-    # ~/.config/garmin and only re-exchanged when it expires.
+    # Key comes from ~/.config/garmin/connect-personal-api-key (chmod 600), the
+    # official client's default, shared with the other Garmin tools on this
+    # machine. The bearer token is cached in ~/.config/garmin and only
+    # re-exchanged when it expires.
     with PersonalApiAuthenticator() as authenticator:
         return authenticator.obtain_token(resolve_api_key()).access_token
 

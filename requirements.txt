@@ -2,4 +2,3 @@ numpy
 plotly
 kaleido
 garmin-connect-personal-api-python
-python-dotenv
