@@ -3,7 +3,6 @@ Description=Regenerate running heatmap twice a day
 
 [Timer]
 OnCalendar=*-*-* 09,18:00 Africa/Johannesburg
-Persistent=true
 RandomizedDelaySec=5min
 
 [Install]
