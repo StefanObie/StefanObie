@@ -30,7 +30,7 @@
 <br>
 
 <p align="justify">
-I am <code>Stefan Oberholzer</code>, a Computer Engineer currently working in electro-optics. Outside of work, I side quest in solve everyday problems and irritations. Most of these side quests are public on my profile. Some examples include self-hosting on my home server, small web apps, automating life admin, and running and race-day tools.
+I am <code>Stefan Oberholzer</code>, a Computer Engineer currently working in the electro-optical field. Outside of work, I side quest in solving everyday problems and irritations. Some examples include self-hosting on my home server, small web apps, automating life admin, and running and race-day tools.
 <br><br>
 I am also an avid runner. Below is a heatmap of my runs over the past year, built using the Garmin Connect Personal API and updated twice a day.
 </p>
@@ -90,13 +90,13 @@ I would be happy to discuss anything here that interests you. Feel free to reach
         <td><a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/></a></td>
         <td><a href="https://nextjs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/></a></td>
         <td><a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/></a></td>
-        <td><a href="https://expressjs.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a></td>
         <td><a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/></a></td>
         <td><a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40"/></a></td>
         <td><a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/></a></td>
         <td><a href="https://flutter.dev"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/></a></td>
         <td><a href="https://developer.android.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/></a></td>
         <td><a href="https://vercel.com/"><img src="https://cdn.simpleicons.org/vercel/888888" alt="vercel" width="40" height="40"/></a></td>
+        <td><a href="https://expressjs.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a></td>
     </tr>
     <tr>
         <td><a href="https://vitest.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" alt="vitest" width="40" height="40"/></a></td>
