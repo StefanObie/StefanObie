@@ -18,7 +18,7 @@
 <div align="left" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
     <a href="mailto:stefan.oberholzer@stickholzer.co.za">
         <img 
-            src="https://img.shields.io/badge/Email-stefan.oberholzer@stickholzer.co.za-0e75b6?style=flat&logo=minutemailer&logoColor=white" alt="Email" /></a>
+            src="https://img.shields.io/badge/Email-stefan.oberholzer@stickholzer.co.za-EA4335?style=flat&logo=minutemailer&logoColor=white" alt="Email" /></a>
     <span style="flex:1"></span>
     <img 
         src="https://komarev.com/ghpvc/?username=stefanobie&label=Profile%20views&color=0e75b6&style=flat" 
@@ -44,19 +44,19 @@ I am also an avid runner. Below is a heatmap of my runs over the past year, buil
 
 > Click on the heatmap for an interactive version.
 
-If anything here catches your interest, feel free to reach out. I'm always happy to chat about what I'm currently working on.
+I would be happy to discuss anything here that interests you. Feel free to reach out.
 
 <p align="left">
-    <a href="mailto:stefan.oberholzer@stickholzer.co.za" target="_blank"><img src="https://img.shields.io/badge/Email-0e75b6?style=for-the-badge&logo=minutemailer&logoColor=white&style=flat&labelColor=0e75b6&label=" alt="Email" height="30" /></a>
-    <a href="https://instagram.com/oberholzer_stefan" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&style=flat&logoColor=white&labelColor=E4405F&label=" alt="Instagram" height="30" /></a>
+    <a href="mailto:stefan.oberholzer@stickholzer.co.za" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=minutemailer&logoColor=white&style=flat&labelColor=EA4335&label=" alt="Email" height="30" /></a>
     <a href="https://linkedin.com/in/stefan-oberholzer" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&style=flat&labelColor=0A66C2&label=in" alt="LinkedIn" height="30" /></a>
+    <a href="https://instagram.com/oberholzer_stefan" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&style=flat&logoColor=white&labelColor=E4405F&label=" alt="Instagram" height="30" /></a>
     <!-- <a href="https://fb.com/xxx" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&style=flat&labelColor=1877F2&label=" alt="Facebook" height="30" /></a> -->
-    <a href="https://open.spotify.com/user/steffie2169" target="_blank"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white&style=flat&labelColor=1DB954&label=" alt="Spotify" height="30" /></a>
     <a href="https://t.me/ObieStefan" target="_blank"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white&style=flat&labelColor=229ED9&label=" alt="Telegram" height="30" /></a>
-    <a href="https://steamcommunity.com/profiles/76561198305384958/" target="_blank"><img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white&style=flat&labelColor=171A21&label=" alt="Steam" height="30" /></a>
+    <a href="https://open.spotify.com/user/steffie2169" target="_blank"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white&style=flat&labelColor=1DB954&label=" alt="Spotify" height="30" /></a>
     <a href="https://discord.gg/hAjJFRrm" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&style=flat&labelColor=5865F2&label=" alt="Discord" height="30" /></a>
-    <a href="https://www.strava.com/athletes/39524226" target="_blank"><img src="https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white&style=flat&labelColor=FC4C02&label=" alt="Strava" height="30" /></a>
+    <a href="https://steamcommunity.com/profiles/76561198305384958/" target="_blank"><img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white&style=flat&labelColor=171A21&label=" alt="Steam" height="30" /></a>
     <a href="https://connect.garmin.com/modern/profile/96c34bcb-00f6-45fb-8eba-3b12c436c91d" target="_blank"><img src="https://img.shields.io/badge/Garmin-007CC3?style=for-the-badge&logo=garmin&logoColor=white&style=flat&labelColor=007CC3&label=" alt="Garmin" height="30" /></a>
+    <a href="https://www.strava.com/athletes/39524226" target="_blank"><img src="https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white&style=flat&labelColor=FC4C02&label=" alt="Strava" height="30" /></a>
     <!-- <a href="https://wa.me/xxxxxxxxxxx" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&style=flat&labelColor=25D366&label=" alt="WhatsApp" height="30" /></a> -->
     <!-- <a href="https://www.waze.com/ul?preview_venue_id=xxx&navigate=yes" target="_blank"><img src="https://img.shields.io/badge/Waze-33CCFF?style=for-the-badge&logo=waze&logoColor=white&style=flat&labelColor=33CCFF&label=" alt="Waze" height="30" /></a> -->
     <!-- <a href="https://www.youtube.com/@xxx" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&style=flat&labelColor=FF0000&label=" alt="YouTube" height="30" /></a> -->
