@@ -1,9 +1,0 @@
-[Unit]
-Description=Regenerate running heatmap twice a day
-
-[Timer]
-OnCalendar=*-*-* 09,18:00 Africa/Johannesburg
-RandomizedDelaySec=5min
-
-[Install]
-WantedBy=timers.target

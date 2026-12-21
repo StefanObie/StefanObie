@@ -3,3 +3,6 @@ notes.md
 .env*
 venv
 __pycache__
+# Generated twice a day by heatmap.py and served from disk by edge nginx
+docs/running_heatmap.html
+images/running_heatmap.svg
